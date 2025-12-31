@@ -1,0 +1,10 @@
+{
+  "dart.flutterSdkPath": "tools/flutter",
+  "search.exclude": {
+    "**/.fvm": true,
+    "**/.git": true,
+    "**/.dart_tool": true,
+    "build/**": true,
+    "tools/**": true
+  }
+}
